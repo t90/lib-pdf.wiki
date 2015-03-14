@@ -9,7 +9,7 @@ This library uses [http://poppler.freedesktop.org/ poppler-qt4] library with QT 
 
 == Usage example: ==
 
-{{{
+```
 
 using (FileStream file = File.OpenRead(@"..\path\to\pdf\file.pdf")) // in file
 {
@@ -25,7 +25,7 @@ using (FileStream file = File.OpenRead(@"..\path\to\pdf\file.pdf")) // in file
     }
 }
 
-}}}
+```
 
 == Installation and configuration ==
 
